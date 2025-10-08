@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/widgetinspect/themes">
+        <file>themes/enfusion_dark.qss</file>
+    </qresource>
+</RCC>

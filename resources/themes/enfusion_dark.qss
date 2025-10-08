@@ -1,0 +1,184 @@
+WidgetInspect--InspectorWindow {
+    background-color: #1a1d23;
+    color: #d9dde7;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
+WidgetInspect--InspectorWindow * {
+    selection-background-color: #2870c8;
+    selection-color: #f2f5ff;
+}
+
+WidgetInspect--InspectorWindow QLabel,
+WidgetInspect--InspectorWindow QCheckBox,
+WidgetInspect--InspectorWindow QRadioButton {
+    color: #e4e8f3;
+    font-weight: 500;
+}
+
+WidgetInspect--InspectorWindow QLabel#HierarchyTitle,
+WidgetInspect--InspectorWindow QLabel#DetailsTitle,
+WidgetInspect--InspectorWindow QLabel#SnapshotTitle,
+WidgetInspect--InspectorWindow QLabel#StyleTitle {
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #f0b232;
+}
+
+WidgetInspect--InspectorWindow QLabel#NotificationBanner {
+    border: 1px solid rgba(240, 178, 50, 0.6);
+    background-color: rgba(51, 54, 63, 0.9);
+    color: #f5d695;
+    font-weight: 600;
+}
+
+WidgetInspect--InspectorWindow QToolButton,
+WidgetInspect--InspectorWindow QPushButton {
+    background-color: #2a2f37;
+    color: #e8ecf8;
+    border: 1px solid #333944;
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+WidgetInspect--InspectorWindow QToolButton:hover:!disabled,
+WidgetInspect--InspectorWindow QPushButton:hover:!disabled {
+    background-color: #3a414e;
+    border-color: #3f4a5a;
+}
+
+WidgetInspect--InspectorWindow QToolButton:pressed,
+WidgetInspect--InspectorWindow QPushButton:pressed {
+    background-color: #1f242c;
+    border-color: #1c2027;
+}
+
+WidgetInspect--InspectorWindow QToolButton:disabled,
+WidgetInspect--InspectorWindow QPushButton:disabled {
+    color: #737984;
+    border-color: #2b2f38;
+    background-color: #1b1f25;
+}
+
+WidgetInspect--InspectorWindow QComboBox,
+WidgetInspect--InspectorWindow QLineEdit {
+    background-color: #1f232a;
+    color: #e2e6f3;
+    border: 1px solid #303540;
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+WidgetInspect--InspectorWindow QComboBox::drop-down {
+    width: 22px;
+    border-left: 1px solid #303540;
+    background-color: #262b34;
+}
+
+WidgetInspect--InspectorWindow QComboBox::down-arrow {
+    image: url(:/qt-project.org/styles/commonstyle/images/arrowdown-16.png);
+    width: 12px;
+    height: 12px;
+}
+
+WidgetInspect--InspectorWindow QComboBox QAbstractItemView {
+    background-color: #1f232a;
+    color: #ecf0fb;
+    border: 1px solid #353c46;
+    selection-background-color: #2b76c8;
+    selection-color: #f3f6ff;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget {
+    background-color: #1c2026;
+    alternate-background-color: #20252d;
+    color: #d3d9e6;
+    border: 1px solid #2d323c;
+    outline: none;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget::item {
+    height: 24px;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget::item:selected {
+    background-color: #285a9a;
+    color: #ffffff;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget::item:hover {
+    background-color: #243041;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget::branch:has-siblings:!adjoins-item,
+WidgetInspect--InspectorWindow QTreeWidget::branch:has-siblings:adjoins-item,
+WidgetInspect--InspectorWindow QTreeWidget::branch:!has-children:!has-siblings:adjoins-item,
+WidgetInspect--InspectorWindow QTreeWidget::branch:closed:has-children:has-siblings,
+WidgetInspect--InspectorWindow QTreeWidget::branch:open:has-children:has-siblings {
+    background: transparent;
+}
+
+WidgetInspect--InspectorWindow QTreeWidget QHeaderView::section {
+    background-color: #232832;
+    color: #9ca4b4;
+    padding: 4px 6px;
+    border: 1px solid #2f3640;
+    border-bottom: 1px solid #1c1f25;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+WidgetInspect--InspectorWindow QPlainTextEdit {
+    background-color: #181c22;
+    color: #e6ebf6;
+    border: 1px solid #2d323c;
+    selection-background-color: #2b76c8;
+    selection-color: #f3f6ff;
+}
+
+WidgetInspect--InspectorWindow QLabel#SnapshotLabel {
+    background-color: #11161d;
+    border: 1px solid #2d323c;
+    color: #94a0ba;
+}
+
+WidgetInspect--InspectorWindow QScrollBar:vertical {
+    background: #161a20;
+    width: 14px;
+    margin: 16px 0 16px 0;
+    border: 1px solid #1e232a;
+}
+
+WidgetInspect--InspectorWindow QScrollBar::handle:vertical {
+    background: #2f3641;
+    min-height: 24px;
+    border-radius: 5px;
+}
+
+WidgetInspect--InspectorWindow QScrollBar::handle:vertical:hover {
+    background: #3a4350;
+}
+
+WidgetInspect--InspectorWindow QScrollBar::add-line:vertical,
+WidgetInspect--InspectorWindow QScrollBar::sub-line:vertical {
+    height: 16px;
+    border: none;
+    background: #1b1f26;
+}
+
+WidgetInspect--InspectorWindow QScrollBar::add-page:vertical,
+WidgetInspect--InspectorWindow QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+WidgetInspect--InspectorWindow QTabWidget::pane,
+WidgetInspect--InspectorWindow QFrame {
+    border: 1px solid #1f232b;
+}
+
+WidgetInspect--InspectorWindow QSplitter::handle {
+    background-color: #20242c;
+}
